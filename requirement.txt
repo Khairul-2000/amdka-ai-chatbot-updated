@@ -1,0 +1,9 @@
+langgraph
+langchain-openai
+langchain
+requests
+pymongo
+python-dotenv
+psycopg2-binary
+chromadb
+sentence-transformers
